@@ -1,0 +1,15 @@
+[submodule "shell-mfe"]
+	path = shell-mfe
+	url = https://github.com/RubenMF99/shell-mfe.git
+[submodule "auth-mfe"]
+	path = auth-mfe
+	url = https://github.com/RubenMF99/auth-mfe.git
+[submodule "order-mfe"]
+	path = order-mfe
+	url = https://github.com/RubenMF99/order-mfe.git
+[submodule "quotation-mfe"]
+	path = quotation-mfe
+	url = https://github.com/RubenMF99/quotation-mfe.git
+[submodule "tracking-mfe"]
+	path = tracking-mfe
+	url = https://github.com/RubenMF99/tracking-mfe.git

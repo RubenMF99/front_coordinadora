@@ -1,6 +1,3 @@
-[submodule "shell-mfe"]
-	path = shell-mfe
-	url = https://github.com/RubenMF99/shell-mfe.git
 [submodule "auth-mfe"]
 	path = auth-mfe
 	url = https://github.com/RubenMF99/auth-mfe.git
@@ -13,3 +10,6 @@
 [submodule "tracking-mfe"]
 	path = tracking-mfe
 	url = https://github.com/RubenMF99/tracking-mfe.git
+[submodule "container-mfe"]
+	path = container-mfe
+	url = https://github.com/RubenMF99/container-mfe.git
